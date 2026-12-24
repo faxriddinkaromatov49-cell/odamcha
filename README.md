@@ -2,7 +2,7 @@
 
 **ChatGPT, Claude yoki Gemini yozgan o'zbekcha matn sun'iy eshitiladimi?** Bu bepul vosita undagi AI qoliplari, ruscha va inglizcha kalkalar hamda kitobiy so'zlarni topadi va o'rniga nima deyishni aytadi. Lotin va kirill yozuvida ishlaydi.
 
-*Free AI text humanizer for the Uzbek language: Claude Code skill, command line and browser checker. [Read in English](README.en.md)*
+*Free AI text humanizer for the Uzbek language: Claude Code skill, command line and browser checker. [English](README.en.md) · [Русский](README.ru.md)*
 
 [**Brauzerda sinab ko'rish**](https://faxriddinkaromatov49-cell.github.io/uzbek-ai-humanizer/) · [Qoidalar](skills/uzbek-ai-humanizer/references/qoidalar.md) · [Qoida qo'shish](CONTRIBUTING.md)
 
@@ -13,6 +13,13 @@
 | Bugungi kunda sun'iy intellekt ta'lim sohasida muhim rol o'ynaydi. U nafaqat vaqtni tejaydi, balki o'quvchilar tomonidan amalga oshiriladigan xatolarni ham kamaytiradi. | Sun'iy intellekt o'qishda ham asqotyapti. Vaqtni tejaydi, o'quvchi ham kamroq xato qiladi. |
 
 "Oldin"dagi beshta belgini dastur topadi. "Keyin"ni esa odam yoki Claude yozadi: dastur matnni o'zi o'zgartirmaydi.
+
+## Kimga kerak
+
+- **SMM va kopirayterlarga:** Telegram va Instagram postlari AI yozganga o'xshab qolmasin.
+- **Blogerlar va ustozlarga:** video ssenariy va dars matni jonli eshitilsin.
+- **Tadbirkorlarga:** mijozga yozilgan xat va e'lon sodda bo'lsin.
+- **Dasturchi va tarjimonlarga:** ilova va saytning o'zbekcha matnida kalka qolmasin.
 
 ## O'rnatish va ishlatish
 
