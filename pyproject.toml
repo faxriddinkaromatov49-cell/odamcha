@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uzbek-ai-humanizer"
+version = "0.1.0"
+description = "Uzbek AI text humanizer: finds AI cliches, calques and bookish words in Uzbek text."
+keywords = ["uzbek", "uzbek-language", "humanizer", "ai-humanizer", "nlp", "linter"]
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+
+[project.scripts]
+uzbek-ai-humanizer = "uzbek_ai_humanizer.tekshir:main"
+
+[tool.setuptools]
+packages = ["uzbek_ai_humanizer"]
+package-dir = { uzbek_ai_humanizer = "skills/uzbek-ai-humanizer/scripts" }
+package-data = { uzbek_ai_humanizer = ["qoidalar.json"] }

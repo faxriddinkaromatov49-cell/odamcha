@@ -1,0 +1,643 @@
+{
+ "kategoriyalar": {
+  "bot": "Chatbot qoldig'i",
+  "qolip": "AI qolipi",
+  "kalka": "Tarjima kalkasi",
+  "kitobiy": "Kitobiy so'z"
+ },
+ "qoidalar": [
+  {
+   "p": "umid qilamanki, bu",
+   "fix": "o'chiring",
+   "cat": "bot",
+   "asos": "tajriba",
+   "izoh": "Chatbot javobining qoldig'i"
+  },
+  {
+   "p": "umid qilamanki bu",
+   "fix": "o'chiring",
+   "cat": "bot",
+   "asos": "tajriba",
+   "izoh": "Chatbot javobining qoldig'i"
+  },
+  {
+   "p": "yana savollaringiz bo'lsa",
+   "fix": "o'chiring",
+   "cat": "bot",
+   "asos": "tajriba",
+   "izoh": "Chatbot javobining qoldig'i"
+  },
+  {
+   "p": "yordam bera olsam",
+   "fix": "o'chiring",
+   "cat": "bot",
+   "asos": "tajriba",
+   "izoh": "Chatbot javobining qoldig'i"
+  },
+  {
+   "p": "albatta! mana",
+   "fix": "o'chiring",
+   "cat": "bot",
+   "asos": "tajriba",
+   "izoh": "Chatbot javobining qoldig'i"
+  },
+  {
+   "p": "albatta, mana",
+   "fix": "o'chiring",
+   "cat": "bot",
+   "asos": "tajriba",
+   "izoh": "Chatbot javobining qoldig'i"
+  },
+  {
+   "p": "ajoyib savol",
+   "fix": "o'chiring",
+   "cat": "bot",
+   "asos": "tajriba",
+   "izoh": "Chatbot javobining qoldig'i"
+  },
+  {
+   "p": "sun'iy intellekt modeli sifatida",
+   "fix": "o'chiring",
+   "cat": "bot",
+   "asos": "tajriba",
+   "izoh": "Chatbot javobining qoldig'i"
+  },
+  {
+   "p": "sun'iy intellekt sifatida men",
+   "fix": "o'chiring",
+   "cat": "bot",
+   "asos": "tajriba",
+   "izoh": "Chatbot javobining qoldig'i"
+  },
+  {
+   "p": "nafaqat*balki",
+   "fix": "ikkinchi fikrni to'g'ridan-to'g'ri ayting",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "\"Not only X, but Y\" qolipi"
+  },
+  {
+   "p": "shunchaki*emas, balki",
+   "fix": "nima ekanini to'g'ridan-to'g'ri ayting",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "\"Not just X, but Y\" qolipi"
+  },
+  {
+   "p": "shunchaki*emas, bu",
+   "fix": "nima ekanini to'g'ridan-to'g'ri ayting",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "\"It's not X, it's Y\" qolipi"
+  },
+  {
+   "p": "bugungi kunda",
+   "fix": "hozir, yoki o'chiring",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Bo'sh kirish"
+  },
+  {
+   "p": "hozirgi kunda",
+   "fix": "hozir",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Bo'sh kirish"
+  },
+  {
+   "p": "zamonaviy dunyoda",
+   "fix": "o'chiring",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Bo'sh kirish"
+  },
+  {
+   "p": "texnologiyalar rivojlangan",
+   "fix": "o'chiring, gapni mavzudan boshlang",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Bo'sh kirish"
+  },
+  {
+   "p": "hech kimga sir emas",
+   "fix": "o'chiring",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Bo'sh kirish"
+  },
+  {
+   "p": "shuni ta'kidlash",
+   "fix": "o'chiring, fikrning o'zini ayting",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Gapni cho'zadi"
+  },
+  {
+   "p": "ta'kidlash joiz",
+   "fix": "o'chiring, fikrning o'zini ayting",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Gapni cho'zadi"
+  },
+  {
+   "p": "ta'kidlash lozim",
+   "fix": "o'chiring, fikrning o'zini ayting",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Gapni cho'zadi"
+  },
+  {
+   "p": "aytib o'tish joiz",
+   "fix": "o'chiring, fikrning o'zini ayting",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Gapni cho'zadi"
+  },
+  {
+   "p": "qayd etish lozim",
+   "fix": "o'chiring, fikrning o'zini ayting",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Gapni cho'zadi"
+  },
+  {
+   "p": "xulosa qilib aytganda",
+   "fix": "qisqasi",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Yakuniy qolip"
+  },
+  {
+   "p": "xulosa o'rnida",
+   "fix": "qisqasi",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Yakuniy qolip"
+  },
+  {
+   "p": "shunday qilib,",
+   "fix": "mana, yoki o'chiring",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Yakuniy qolip"
+  },
+  {
+   "p": "muhim ahamiyatga ega",
+   "fix": "nima uchun kerakligini ayting",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Shishirilgan baho"
+  },
+  {
+   "p": "muhim ahamiyat kasb et",
+   "fix": "nima uchun kerakligini ayting",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Shishirilgan baho"
+  },
+  {
+   "p": "ahamiyat kasb et",
+   "fix": "nima uchun kerakligini ayting",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Shishirilgan baho"
+  },
+  {
+   "p": "ajralmas qism",
+   "fix": "aniq bog'liqlikni ayting",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Shishirilgan baho"
+  },
+  {
+   "p": "beqiyos",
+   "fix": "aniq raqam yoki misol bering",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Shishirilgan baho"
+  },
+  {
+   "p": "inqilobiy",
+   "fix": "nima o'zgarganini ayting",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Shishirilgan baho. Tarixiy ma'noda to'g'ri"
+  },
+  {
+   "p": "cheksiz imkoniyat",
+   "fix": "aniq imkoniyatni ayting",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Shishirilgan baho"
+  },
+  {
+   "p": "keng imkoniyatlar",
+   "fix": "aniq imkoniyatni ayting",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Shishirilgan baho"
+  },
+  {
+   "p": "yangi bosqichga olib chiq",
+   "fix": "nima yaxshilanishini ayting",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Reklama qolipi"
+  },
+  {
+   "p": "yangi bosqichga ko'tar",
+   "fix": "nima yaxshilanishini ayting",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Reklama qolipi"
+  },
+  {
+   "p": "sirlarini ochib ber",
+   "fix": "nimani ko'rsatishingizni ayting",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Reklama qolipi"
+  },
+  {
+   "p": "sizni ajoyib",
+   "fix": "o'chiring, nima borligini ayting",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Reklama qolipi"
+  },
+  {
+   "p": "keling, birgalikda",
+   "fix": "o'chiring, ishni boshlang",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Sahna ochish"
+  },
+  {
+   "p": "keling, ko'rib chiqamiz",
+   "fix": "qani, ko'ramiz",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Sahna ochish"
+  },
+  {
+   "p": "ushbu maqolada",
+   "fix": "o'chiring, mavzudan boshlang",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Sahna ochish"
+  },
+  {
+   "p": "ushbu videoda",
+   "fix": "o'chiring, mavzudan boshlang",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Sahna ochish"
+  },
+  {
+   "p": "ushbu postda",
+   "fix": "o'chiring, mavzudan boshlang",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Sahna ochish"
+  },
+  {
+   "p": "bugun biz",
+   "fix": "o'chiring, mavzudan boshlang",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Sahna ochish"
+  },
+  {
+   "p": "hurmatli obunachilar",
+   "fix": "o'chiring",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Sahna ochish"
+  },
+  {
+   "p": "har birimiz bilamizki",
+   "fix": "o'chiring",
+   "cat": "qolip",
+   "asos": "tajriba",
+   "izoh": "Bo'sh kirish"
+  },
+  {
+   "p": "amalga oshir",
+   "fix": "fe'lning o'zi: to'ladi, sotib oldi, qildi",
+   "cat": "kalka",
+   "asos": "manba",
+   "izoh": "Ruscha \"совершить, осуществить\" kalkasi"
+  },
+  {
+   "p": "tomonidan",
+   "fix": "egani oldinga qo'ying: \"o'quvchilar qilgan xato\"",
+   "cat": "kalka",
+   "asos": "manba",
+   "izoh": "Majhul gapni cho'zadi"
+  },
+  {
+   "p": "ulashing",
+   "fix": "tashlang, yuboring",
+   "cat": "kalka",
+   "asos": "manba",
+   "izoh": "\"Поделиться\" kalkasi. Nonni ulashish to'g'ri"
+  },
+  {
+   "p": "dush qabul qil",
+   "fix": "cho'miling, yuvining",
+   "cat": "kalka",
+   "asos": "manba",
+   "izoh": "\"Принять душ\" kalkasi"
+  },
+  {
+   "p": "muhim rol o'yna",
+   "fix": "kerak, ta'sir qiladi",
+   "cat": "kalka",
+   "asos": "tajriba",
+   "izoh": "\"Играть роль\" kalkasi"
+  },
+  {
+   "p": "katta rol o'yna",
+   "fix": "ko'p ta'sir qiladi",
+   "cat": "kalka",
+   "asos": "tajriba",
+   "izoh": "\"Играть роль\" kalkasi"
+  },
+  {
+   "p": "o'z navbatida",
+   "fix": "o'chiring, yoki \"esa\"",
+   "cat": "kalka",
+   "asos": "tajriba",
+   "izoh": "\"В свою очередь\" kalkasi"
+  },
+  {
+   "p": "birinchi navbatda",
+   "fix": "avval",
+   "cat": "kalka",
+   "asos": "tajriba",
+   "izoh": "\"В первую очередь\" kalkasi"
+  },
+  {
+   "p": "shu bilan birga",
+   "fix": "yana, lekin",
+   "cat": "kalka",
+   "asos": "tajriba",
+   "izoh": "\"Вместе с тем\" kalkasi"
+  },
+  {
+   "p": "nuqtai nazaridan",
+   "fix": "-cha: \"menimcha\", yoki \"tomondan\"",
+   "cat": "kalka",
+   "asos": "tajriba",
+   "izoh": "\"С точки зрения\" kalkasi"
+  },
+  {
+   "p": "ma'noga ega",
+   "fix": "ma'nosi bor",
+   "cat": "kalka",
+   "asos": "tajriba",
+   "izoh": "\"Иметь смысл\" kalkasi"
+  },
+  {
+   "p": "imkoniyatga ega",
+   "fix": "qila oladi, imkoni bor",
+   "cat": "kalka",
+   "asos": "tajriba",
+   "izoh": "\"Иметь возможность\" kalkasi"
+  },
+  {
+   "p": "yechimga ega",
+   "fix": "yechimi bor",
+   "cat": "kalka",
+   "asos": "tajriba",
+   "izoh": "\"Иметь решение\" kalkasi"
+  },
+  {
+   "p": "qaror qabul qil",
+   "fix": "qaror qildi, hal qildi",
+   "cat": "kalka",
+   "asos": "tajriba",
+   "izoh": "Rasmiy matnda to'g'ri"
+  },
+  {
+   "p": "ishtirok etishni xohla",
+   "fix": "qatnashmoqchi",
+   "cat": "kalka",
+   "asos": "tajriba"
+  },
+  {
+   "p": "e'tibor qarat",
+   "fix": "qarang, e'tibor bering",
+   "cat": "kalka",
+   "asos": "tajriba",
+   "izoh": "\"Обратить внимание\" kalkasi"
+  },
+  {
+   "p": "mazkur",
+   "fix": "shu, bu",
+   "cat": "kitobiy",
+   "asos": "manba"
+  },
+  {
+   "p": "binobarin",
+   "fix": "demak",
+   "cat": "kitobiy",
+   "asos": "manba"
+  },
+  {
+   "p": "ushbu",
+   "fix": "shu, bu",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "mavjud emas",
+   "fix": "yo'q",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "mavjud",
+   "fix": "bor",
+   "cat": "kitobiy",
+   "asos": "tajriba",
+   "except": [
+    "mavjudot",
+    "mavjudlig"
+   ]
+  },
+  {
+   "p": "hisoblanadi",
+   "fix": "-dir, yoki o'chiring: \"Toshkent poytaxt\"",
+   "cat": "kitobiy",
+   "asos": "tajriba",
+   "izoh": "Hisob-kitob ma'nosida to'g'ri"
+  },
+  {
+   "p": "yuzasidan",
+   "fix": "bo'yicha, haqida",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "foydalaning",
+   "fix": "ishlating",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "foydalanish orqali",
+   "fix": "ishlatib",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "qo'llaymiz",
+   "fix": "ishlatamiz",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "hosil bo'ladi",
+   "fix": "chiqadi",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "aniqlaymiz",
+   "fix": "topamiz",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "ko'rib chiqamiz",
+   "fix": "qaraymiz, ko'ramiz",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "diqqat qiling",
+   "fix": "qarang",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "keyingi bosqich",
+   "fix": "endi, keyin",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "shuningdek",
+   "fix": "yana, ham",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "biroq",
+   "fix": "lekin",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "natijada",
+   "fix": "shunda, oxiri",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "sababli",
+   "fix": "uchun, chunki",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "talab etiladi",
+   "fix": "kerak",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "talab qilinadi",
+   "fix": "kerak",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "zarur hisoblanadi",
+   "fix": "kerak",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "lozim",
+   "fix": "kerak",
+   "cat": "kitobiy",
+   "asos": "tajriba",
+   "except": [
+    "lozimat"
+   ]
+  },
+  {
+   "p": "yodda saqlang",
+   "fix": "esingizda tursin",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "samarali",
+   "fix": "ishlaydigan, foydali",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "mavjud bo'lgan",
+   "fix": "bor",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "qiyinchilik tug'dir",
+   "fix": "qiyin",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "ta'minlaydi",
+   "fix": "beradi, qiladi",
+   "cat": "kitobiy",
+   "asos": "tajriba",
+   "izoh": "Oila ta'minlash to'g'ri"
+  },
+  {
+   "p": "yuqori sifatli",
+   "fix": "yaxshi, yoki sifatini aniq ayting",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "turli xil",
+   "fix": "har xil",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "juda ham",
+   "fix": "juda",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "ega bo'ling",
+   "fix": "oling",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  },
+  {
+   "p": "ega bo'lasiz",
+   "fix": "olasiz, sizda bo'ladi",
+   "cat": "kitobiy",
+   "asos": "tajriba"
+  }
+ ]
+}

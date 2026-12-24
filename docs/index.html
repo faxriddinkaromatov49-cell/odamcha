@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uzbek AI Humanizer: o'zbekcha AI matnni tabiiy qilish</title>
+<meta name="description" content="ChatGPT yoki Claude yozgan o'zbekcha matndagi AI qoliplari, tarjima kalkalari va kitobiy so'zlarni bepul topadi. Free Uzbek AI text humanizer.">
+<link rel="canonical" href="https://faxriddinkaromatov49-cell.github.io/uzbek-ai-humanizer/">
+<meta property="og:title" content="Uzbek AI Humanizer">
+<meta property="og:description" content="O'zbekcha AI matnni tabiiy tilga o'girishga yordam beradi. Bepul, brauzerda.">
+<meta property="og:image" content="https://faxriddinkaromatov49-cell.github.io/uzbek-ai-humanizer/ekran.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M4 20q4-8 8 0t8 0 8 0' fill='none' stroke='%23d3222a' stroke-width='4' stroke-linecap='round'/></svg>">
+<style>
+:root{--bg:#fff;--ink:#17202e;--dim:#5b6675;--line:#d5dbe3;--soft:#f3f5f8;--bot:#7a3fc4;--qolip:#d3222a;--kalka:#1f62c9;--kitobiy:#a35f00}
+@media (prefers-color-scheme:dark){:root{--bg:#12171f;--ink:#e8ecf2;--dim:#9aa6b6;--line:#303a48;--soft:#1b222d;--bot:#bd93f5;--qolip:#ff7a7a;--kalka:#83b1ff;--kitobiy:#eab060}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main,footer{max-width:1120px;margin:auto;padding:0 20px}
+header{padding:44px 0 24px;display:grid;gap:24px}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.05;margin:0;letter-spacing:-.03em;text-decoration:underline wavy var(--qolip) 3px;text-underline-offset:.2em}
+header p{margin:0;max-width:52ch;color:var(--dim)}
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-bottom:12px}
+button{font:inherit;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:7px 14px;cursor:pointer}
+button:hover{border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--kalka);outline-offset:2px}
+label{cursor:pointer}
+.panes{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.panes>*{min-height:260px;padding:18px;font:inherit;font-size:18px;line-height:1.75;min-width:0}
+textarea{width:100%;border:0;border-right:1px solid var(--line);background:var(--bg);color:var(--ink);resize:vertical;outline-offset:-3px!important}
+#out{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--soft)}
+mark{background:none;color:inherit;text-decoration:underline wavy 2px;text-underline-offset:5px;text-decoration-skip-ink:none}
+mark sup{font-size:12px;line-height:0;font-weight:700;margin-left:2px}
+.bot{--c:var(--bot)}.qolip{--c:var(--qolip)}.kalka{--c:var(--kalka)}.kitobiy{--c:var(--kitobiy)}
+mark{text-decoration-color:var(--c)}mark sup,.tur{color:var(--c)}
+#sum{font-size:22px;font-weight:650;margin:26px 0 6px}
+ol,ul{list-style:none;padding:0;margin:0}
+#list li{display:grid;grid-template-columns:2ch minmax(0,1fr) minmax(0,1.4fr);gap:4px 16px;padding:12px 0;border-top:1px solid var(--line)}
+#list li>*{min-width:0;overflow-wrap:anywhere}
+.n{color:var(--dim);font-variant-numeric:tabular-nums}
+.tur,.izoh{font-size:14px;display:block}.izoh{color:var(--dim)}
+#style li{padding:12px 0;border-top:1px solid var(--line);color:var(--dim)}
+footer{color:var(--dim);font-size:15px;padding-top:28px;padding-bottom:48px}
+a{color:var(--kalka)}
+@media (max-width:760px){header{padding-top:28px}.panes{grid-template-columns:1fr}.panes>*{min-height:180px}textarea{border-right:0;border-bottom:1px solid var(--line)}#list li{grid-template-columns:2ch minmax(0,1fr)}#list li>:last-child{grid-column:2}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>Uzbek AI Humanizer</h1><p>AI yozgan o'zbekcha matnni qo'ying. AI qoliplari, tarjima kalkalari va kitobiy so'zlarning tagiga chizib, o'rniga nima deyishni aytadi. Matningiz brauzerdan chiqmaydi.</p></header>
+<div class="bar"><button id="ex" type="button">Misol qo'yish</button><button id="clr" type="button">Tozalash</button><label><input type="checkbox" id="ras"> Rasmiy matn (kitobiy so'zlarga tegma)</label></div>
+<div class="panes"><textarea id="in" aria-label="Matn" spellcheck="false" placeholder="Matnni shu yerga qo'ying. Lotin ham, kirill ham bo'ladi."></textarea><div id="out" aria-label="Belgilangan matn"></div></div>
+<p id="sum" role="status"></p>
+<ol id="list"></ol>
+<ul id="style"></ul>
+</main>
+<footer>Bu AI detektor emas: belgilar odam yozgan matnda ham uchraydi. Kod va qoidalar <a href="https://github.com/faxriddinkaromatov49-cell/uzbek-ai-humanizer">GitHub'da</a>, MIT litsenziyasi.</footer>
+<script src="qoidalar.js"></script>
+<script src="humanizer.js"></script>
+<script>
+const $ = (id) => document.getElementById(id);
+const MISOL = "Bugungi kunda sun'iy intellekt ta'lim sohasida muhim rol o'ynaydi. U nafaqat vaqtni tejaydi, balki o'quvchilar tomonidan amalga oshiriladigan xatolarni ham kamaytiradi.\n\nMazkur ilova orqali siz keng imkoniyatlarga ega bo'lasiz. Do'stlaringiz bilan ulashing!";
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
+function chiz() {
+  const matn = $("in").value;
+  const r = humanizer.tekshir(matn, $("ras").checked ? "rasmiy" : "jonli");
+  const out = [], list = [];
+  let joy = 0;
+  r.topilmalar.forEach((t, i) => {
+    out.push(matn.slice(joy, t.bosh));
+    const m = el("mark", t.tur, t.matn);
+    m.append(el("sup", "", i + 1));
+    out.push(m);
+    joy = t.oxir;
+    const li = el("li", t.tur), a = el("div"), b = el("div", "", t.tavsiya);
+    a.append(el("span", "", t.matn), el("span", "tur", QOIDALAR.kategoriyalar[t.tur]));
+    if (t.izoh) b.append(el("span", "izoh", t.izoh));
+    li.append(el("span", "n", i + 1), a, b);
+    list.push(li);
+  });
+  out.push(matn.slice(joy));
+  $("out").replaceChildren(...out);
+  $("list").replaceChildren(...list);
+  $("style").replaceChildren(...r.uslub.map((s) => el("li", "", s)));
+  $("sum").textContent = !r.sozlar ? "" : r.soni ? `${r.sozlar} so'zda ${r.soni} ta belgi topildi` : "Belgi topilmadi";
+}
+$("in").addEventListener("input", chiz);
+$("ras").addEventListener("change", chiz);
+$("ex").addEventListener("click", () => { $("in").value = MISOL; chiz(); });
+$("clr").addEventListener("click", () => { $("in").value = ""; chiz(); $("in").focus(); });
+$("in").value = MISOL;
+chiz();
+</script>
+</body>
+</html>

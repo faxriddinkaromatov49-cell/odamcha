@@ -1,0 +1,7 @@
+{
+  "name": "uzbek-ai-humanizer",
+  "owner": { "name": "faxriddinkaromatov49-cell" },
+  "plugins": [
+    { "name": "uzbek-ai-humanizer", "source": "./", "description": "O'zbekcha matnni AI ohangidan tozalaydi. Makes AI-written Uzbek text sound human." }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "uzbek-ai-humanizer",
+  "version": "0.1.0",
+  "description": "O'zbekcha matnni AI ohangidan tozalaydi. Makes AI-written Uzbek text sound human.",
+  "author": { "name": "faxriddinkaromatov49-cell" },
+  "license": "MIT"
+}
